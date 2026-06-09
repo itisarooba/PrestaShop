@@ -475,7 +475,7 @@ class ValidateCore
      *
      * @return bool Validity is ok or not
      */
-    public static function isSearchableName($name)
+    public static function isSearchableName(string $name): bool
     {
         return (bool) preg_match('/[\p{L}\p{N}]/u', (string) $name);
     }
