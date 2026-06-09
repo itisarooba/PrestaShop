@@ -394,7 +394,7 @@ class ValidateCoreTest extends TestCase
     /**
      * @dataProvider isSearchableNameDataProvider
      */
-    public function testIsSearchableName($expected, $input)
+    public function testIsSearchableName(bool $expected, string $input)
     {
         $this->assertSame($expected, (bool) Validate::isSearchableName($input));
     }
