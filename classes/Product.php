@@ -5671,7 +5671,7 @@ class ProductCore extends ObjectModel
             (int) $address->id_country,
             (int) $address->id_state,
             $address->postcode,
-            (int) Configuration::get('PS_CURRENCY_DEFAULT'),
+            (int) Configuration::get('PS_DEFAULT_CURRENCY'),
             (int) Group::getCurrent()->id,
             $quantity,
             false,
@@ -5680,11 +5680,7 @@ class ProductCore extends ObjectModel
             false,
             true,
             $noSpecificPrice,
-            false,
-            (int) $context->customer->id,
-            true,
-            (int) $context->cart->id,
-            $quantity
+            false
         );
 
         // And we calculate the precise ratio
