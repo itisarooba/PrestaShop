@@ -6,9 +6,7 @@
 
 namespace PrestaShop\PrestaShop\Core\Domain\BusinessEntity\Exception;
 
-use Exception;
-
-class BusinessEntityConstraintException extends Exception
+class BusinessEntityConstraintException extends BusinessEntityException
 {
     /**
      * When business entity id value is invalid
